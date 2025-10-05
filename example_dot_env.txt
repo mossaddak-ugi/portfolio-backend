@@ -1,0 +1,4 @@
+
+SECRET_KEY=django-insecure-b9hi($_khp#0+(^5@(vepub1nt#9r=ngspkh9v-4!sr%py5g4f
+
+DEBUG=True
